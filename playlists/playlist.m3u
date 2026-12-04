@@ -28,6 +28,13 @@ https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rxwrzbqvhd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vax19ewjes/out/v1/f077d112d47e4a899664fa27031ba9fa/cenc.mpd
+#EXTINF:-1 tvg-id="B0HP6TQVJP" tvg-name="Dec 4 - PTT Winston Salem" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.853d0d8c-51fd-4089-9b4f-0f9dc0934e85/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 4 - PTT Winston Salem
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e7070bcad2fe33ae778c366b303c47c4:49720f1911bb41c73fb43785291c62e9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://a171live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprJrilBhprEvIlA2Zha2FtYWkCeChmaWQ6MDFhMjQyMDEtZTI0OC03M2ZjLWJmNGYtNGE2ZGVhZThhMGFjGQE4oQWhAngzL25vemN2ZXdybW8vb3V0L3YxL2YzNjExNDM1MTBhZjRhMzM5MjI0MzYxYTcwMGJhMjRhWCC67iPC6Y81onRi6lGjVpgdBO_0PkuWqPHvhPmF55BpRg/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/nozcvewrmo/out/v1/f361143510af4a339224361a700ba24a/3b060b9e-12a0-45ca-9a07-cad96a15508e-cenc.mpd
 #EXTINF:-1 tvg-id="B0HSY6KCGT" tvg-name="Dec 4 - UTR Pro Fall Slam Champs Miami" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a06dbb63-1c6d-45dc-8544-a7915a42ec36/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 4 - UTR Pro Fall Slam Champs Miami
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
