@@ -7,6 +7,20 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/3e2jwzlivy/out/v1/8093f930120e4a9ca62422f5b18ded4f/cenc.mpd
+#EXTINF:-1 tvg-id="B0HS8HNGWL" tvg-name="D1-AA Championship Game: Northeastern vs. Notre Dame" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.72a8a1d2-4aeb-4606-a931-c843ec33e8db/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",D1-AA Championship Game: Northeastern vs. Notre Dame
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6670dbc6eb97a1c7fc6395d952fb00b7:72a3574c534811db5a4804695a184221
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ed2ez0prtb/out/v1/811d58e2ba00485eb2a4d5724a2ba196/cenc.mpd
+#EXTINF:-1 tvg-id="B0HP6HTWN9" tvg-name="David Benavidez vs. Michal Cieslak: Prelims" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.51de82cd-bdd3-49d2-bfb9-85052cfd4e9f/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMjpg_.jpg" group-title="Prime Video Free Sports",David Benavidez vs. Michal Cieslak: Prelims
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5144ed429e88b4bccfad5dd8aac8b948:56c0f0edf866b87d80fe81bd1d5e951f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://a148live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprKF6ABhprFJgAA2Zha2FtYWkCeChmaWQ6MDFhMjQ4NzEtYzI2ZS03NjFhLTg4OWQtZTRlZjU2MmExZDM5GQE4oQWhAngzLzhmc3piY3JrNjgvb3V0L3YxLzlhMzY1NTEzZDA3ZjQ1ZjdiNjljOWFjNTcwZWE4N2NlWCD7Lz5T5CNPtHia_9DnQhG3cokbr0UeUJDC3NZbOqZ0SA/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/8fszbcrk68/out/v1/9a365513d07f45f7b69c9ac570ea87ce/a3f549b9-5784-4b92-abc3-fe06d463b93a-cenc.mpd
 #EXTINF:-1 tvg-id="B0HPQLM1NJ" tvg-name="Dec 5 - PTT Winston Salem" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.601684d7-8a50-4afe-991e-c52499edd26b/11/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 5 - PTT Winston Salem
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -14,20 +28,6 @@ https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/3e2jwzli
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://a140live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprKFCMBhprFIoMA2Zha2FtYWkCeChmaWQ6MDFhMjQ4M2ItM2Y1NC03MWEzLTkzMmMtYzQ5NTA1MDdmMTU0GQE4oQWhAngzL2dodHprdW42bnUvb3V0L3YxL2Q0NjMyOTIwMGJhNjQ2MTM4Y2M0MDhjYTVmNzAzNjdiWCAM6Qwmkr2Q-wD6SZOKdco0gU7uaD8QtsDW0-ovgzBBZg/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/ghtzkun6nu/out/v1/d46329200ba646138cc408ca5f70367b/2867a808-0a0d-4170-b2f0-7860533aba1f-cenc.mpd
-#EXTINF:-1 tvg-id="B0HSWW22DR" tvg-name="Dec 5 - UTR Pro Fall Slam Champs Miami" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.154a1eb5-9004-4831-81c2-7ac7257e0d40/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 5 - UTR Pro Fall Slam Champs Miami
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=19fa7cc4f767fea3d53c0d33442eb4e3:80d4adcfc3503be1e0c06fcb7bca6ef0
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
-https://a132live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprKFCLBhprFIoLA2Zha2FtYWkCeChmaWQ6MDFhMjQ4M2ItM2M2ZC03N2Q5LWIwNDktNjZiMzNjYjdhMGE2GQE4oQWhAngzL2xrNnc4ZGh1eWUvb3V0L3YxL2VmMGJlZTljNDUxYTRjYzA5NGJkZmI4YzczOWE0MTlmWCA11VCFx2RBqMDT6qMDarVvcTYuRvS8Qt8klB8yQi9dog/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/lk6w8dhuye/out/v1/ef0bee9c451a4cc094bdfb8c739a419f/9867dcc6-8067-4eb4-b558-c528d334529e-cenc.mpd
-#EXTINF:-1 tvg-id="B0HTBHGCC9" tvg-name="Fort Lewis at Colorado-Colorado Springs" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bf9cc6b5-4beb-4df4-90e0-f6a852864096/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",Fort Lewis at Colorado-Colorado Springs
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6670dbc6eb97a1c7fc6395d952fb00b7:72a3574c534811db5a4804695a184221
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ed2ez0prtb/out/v1/811d58e2ba00485eb2a4d5724a2ba196/cenc.mpd
 #EXTINF:-1 tvg-id="B0HSSBWK4K" tvg-name="Mississippi Valley State at Jackson State" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.19912c91-6c67-4028-9b85-674b0fe37935/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",Mississippi Valley State at Jackson State
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
