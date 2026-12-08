@@ -1,12 +1,5 @@
 #EXTM3U x-tvg-url=""
 
-#EXTINF:-1 tvg-id="cfy-15136" tvg-name="ILT International League T20" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10" group-title="CFY Live Cricket",ILT International League T20
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=10949eb3849a702b971fc7b2052eb376:07a687cf09cb6085ffc117c603d69c93
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yxasvwzdif/out/v1/92e7d42863164e149eaf6cab902af505/cenc.mpd
 #EXTINF:-1 tvg-id="B0HSBJ87Y6" tvg-name="International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.aa576f1e-7adf-4eef-8792-cdcd8bbae1f3/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow Cricket Event Info",International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -35,7 +28,7 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprK6pEBhprF-PEA2ZmYXN0bHkCeChmaWQ6MDFhMjU1NTEtYjk2YS03MGNlLWFhNDQtNTBhYzU0YTMyZTc5GQE4oQWhAnghL3BsYXliYWNrL20vbTV6YWR0amIzZS9tNXphZHRqYjNlWCC8-ycTOvwCYUyVG69NF2vTP9wEb1jj28PFcMJald9sWQ/CMH/2386fc3229234e56b77d17303694bdd0/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_a0ebfaae-d881-4d8e-9ba1-4e699ba79f4f_us-east-1_cmh_dash_h264/playback/m/m5zadtjb3e/m5zadtjb3e/cenc.mpd?aws.sessionId=014f7070-6339-42e9-83d0-6f39bd936fa5
-#EXTINF:-1 tvg-id="B0HTGMXXW8" tvg-name="Viking FK vs. Feyenoord" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.dea85a20-8221-434c-8857-b0ea48c11dd6/10/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="Prime Video Free Sports",Viking FK vs. Feyenoord
+#EXTINF:-1 tvg-id="B0HTGMXXW8" tvg-name="Unknown Match" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.dea85a20-8221-434c-8857-b0ea48c11dd6/10/CAROUSEL-BACKGROUND-8X3/en-US/3840x1440._UR3840,1440_SX2160_FMpng_.png" group-title="Prime Video Free Sports",Unknown Match
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
