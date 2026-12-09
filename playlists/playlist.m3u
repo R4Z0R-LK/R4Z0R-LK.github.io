@@ -14,6 +14,13 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bcjcrftwjt/out/v1/43529684cb174fabba4830edfe7d279e/cenc.mpd
+#EXTINF:-1 tvg-id="B0HQR11Q98" tvg-name="Dec 9 - UTR PTT Columbus" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9e4a7517-c235-447a-8c90-fb7f788029f2/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 9 - UTR PTT Columbus
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=aced4fb6218920c68cd11dae5dc809d8:6ca22ae91220d6a18e257933eafc36d9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://a120live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprLVcwBhprGZCwA2Zha2FtYWkCeChmaWQ6MDFhMjViZGQtMzAxOC03NTEyLWI3YTktZmZlNTlmM2FmMTk2GQE4oQWhAngzL3czZ3N0aTVqNjYvb3V0L3YxLzU3YzA3OWRlNjIxOTRkOGE5OTYzMjc4ZmY5NjlhN2NkWCAlAXqboySIheTB-CT3Qlh8saXowmdpW-61YHR_-e2VnQ/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/w3gsti5j66/out/v1/57c079de62194d8a9963278ff969a7cd/7fbda91e-e320-4abd-bc8a-e089f14379e0-cenc.mpd
 #EXTINF:-1 tvg-id="B0H581943N" tvg-name="LIVE: Tennis Premier League - Day Two" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.561386d8-6f3e-4a2c-81c1-a7261acff971/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",LIVE: Tennis Premier League - Day Two
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
