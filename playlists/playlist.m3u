@@ -1,10 +1,12 @@
 #EXTM3U x-tvg-url=""
 
 #EXTINF:-1 tvg-id="cfy-15686" tvg-name="New Zealand Women vs Bangladesh Women" tvg-logo="https://img.sofascore.com/api/v1/team/213115/image" group-title="CFY Live Cricket",New Zealand Women vs Bangladesh Women
-#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/criclive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=9cfe8e36d3ce53a12ef22150b53cd038-1796870062997
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/5/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow Cricket Event Info",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -19,7 +21,7 @@ https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/preumiuess
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://ABDJGUDAAAAAAAAMLBOPEA6ZJ5O3R.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLdzGBhprGhZGA2pjbG91ZGZyb250AngoZmlkOjAxYTI1ZGU3LTA0ZTktNzVhNi04MGIwLWFiY2QyMjYzOGJhZRkBOKEFoQJ4IS9wbGF5YmFjay9tL3ZnYzFoaTl6bzAvdmdjMWhpOXpvMFgg1oXaZ0cUXwVIelUnDL2nYfZS8Wtj83D237KDXs_E2iU/CMH/f0e11f989be048448185d55c8623a5ff/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_fc5da3a5-598e-42d0-852c-a28df991fe22_us-east-1_cmh_dash_h264/playback/m/vgc1hi9zo0/vgc1hi9zo0/cenc.mpd?aws.sessionId=d9b13fbf-7753-40e0-b9e7-d98b1c188d9f
-#EXTINF:-1 tvg-id="B0HTTCF2FC" tvg-name="Briar Cliff at Morningside University" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.74240a2a-6a5d-4ce1-b449-8eec1161933a/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",Briar Cliff at Morningside University
+#EXTINF:-1 tvg-id="B0HTTCF2FC" tvg-name="Briar Cliff at Morningside University" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.74240a2a-6a5d-4ce1-b449-8eec1161933a/6/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",Briar Cliff at Morningside University
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b5cd8bdd8a0af6a119c959a7a7dccb0c:d6049fd58c23549e135381470531c01e
