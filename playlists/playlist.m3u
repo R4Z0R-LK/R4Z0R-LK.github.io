@@ -1,12 +1,5 @@
 #EXTM3U x-tvg-url=""
 
-#EXTINF:-1 tvg-id="B0HS5D11GM" tvg-name="International League T20 2026 - 25th Match - Dubai Capitals vs Gulf Giants" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.bff264bf-7410-4925-8355-7b795cad0ec1/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow Cricket Event Info",International League T20 2026 - 25th Match - Dubai Capitals vs Gulf Giants
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2364d475692d81900751f625bc5341b1:95552c18957e5ceaae4189f2517118fd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/4wfzb2hia8/out/v1/e879cae27d71418da8f46857e6220011/cenc.mpd
 #EXTINF:-1 tvg-id="B0HR68182Z" tvg-name="Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cc0f1bf1-e8c2-4b33-825f-db83354fecf3/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow Cricket Event Info",Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -21,7 +14,7 @@ https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ulr08elnvl
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://a111live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprLqiwBhprGuIwA2Zha2FtYWkCeChmaWQ6MDFhMjYxMDMtOGRkNy03NjQ0LTg2NjEtNGY2NTExOGY5ODFkGQE4oQWhAngzL253MmVkajJwb3Uvb3V0L3YxL2QwYmM0NmE0YTY0ZjRjOThhMDViOGYxYmY0MTNmODhkWCBjy0yiZSvK6kL8zotNcwNnPE3EGfld-jMxRzfV2nBcKw/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/nw2edj2pou/out/v1/d0bc46a4a64f4c98a05b8f1bf413f88d/02db8c28-dbaf-428c-aad1-1256ffe64c24-cenc.mpd
-#EXTINF:-1 tvg-id="B0HSMVBJGX" tvg-name="Dec 10 - UTR PTT Fort Worth" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.dbea671c-0708-4e99-ab87-4325269c83ad/7/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 10 - UTR PTT Fort Worth
+#EXTINF:-1 tvg-id="B0HSMVBJGX" tvg-name="Dec 10 - UTR PTT Fort Worth" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.dbea671c-0708-4e99-ab87-4325269c83ad/8/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 10 - UTR PTT Fort Worth
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8239caff160a6b9b95b38bd8aa54c898:e4cbac419825eea2957d4cabeddf3f98
