@@ -1,12 +1,5 @@
 #EXTM3U x-tvg-url=""
 
-#EXTINF:-1 tvg-id="B0HQDMN6TN" tvg-name="International League T20 2026 - 26th Match - Sharjah Warriorz vs Mi Emirates" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.fee8d4cc-0bea-4d6c-bf26-d1913a273bd5/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow Cricket Event Info",International League T20 2026 - 26th Match - Sharjah Warriorz vs Mi Emirates
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=82a46f6536f59365e3447250bd61380a:395428dbd3e95aef365720eab2f0ed50
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xggmfctqgb/out/v1/4d1fafeb73e24a0d9100ad138e334849/cenc.mpd
 #EXTINF:-1 tvg-id="B0HS8HMDZ1" tvg-name="Bowling" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.dda7cd4d-f36f-4443-ba4f-f823098e03c5/7/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",Bowling
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -21,13 +14,34 @@ https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprL9cFBhprHBCFA2ZmYXN0bHkCeChmaWQ6MDFhMjY1YTAtOGFhYy03MmJmLTlmNTItYWQ2YjI0OGQ4YjdiGQE4oQWhAngzL2picGFhZGQ1cnYvb3V0L3YxL2RhY2I2YjAyMjEyMTQ1ZjdhYzE2MzliOWI0ZWVkZTgwWCC1LlnJHdpY_MtHv--t_o9mVM56bs31Z3N8KHx8doymOg/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/jbpaadd5rv/out/v1/dacb6b02212145f7ac1639b9b4eede80/2653c7e3-4632-4cfe-836f-a37480dca0a2-cenc.mpd
-#EXTINF:-1 tvg-id="B0HSBJKRJH" tvg-name="Dubai Basketball vs. Besiktas" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bd44e66c-89c0-4e01-b729-b5b3b23a7e6c/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",Dubai Basketball vs. Besiktas
+#EXTINF:-1 tvg-id="B0HSL3MSBW" tvg-name="Dec 11 - UTR PTT Fort Worth" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.841678d1-7ddc-471e-a098-04dc8505235f/7/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 11 - UTR PTT Fort Worth
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20
+#KODIPROP:inputstream.adaptive.license_key=f3c776f8889a210984bc54d8d652afce:53ea8e3bd6cd16e748c558fb7d3db853
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd
+https://ABDJ4XSAAAAAAAAMCGJCL7OTPQVS5.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprMA9JBhprHEjJA2pjbG91ZGZyb250AngoZmlkOjAxYTI2NjdjLTUxODQtNzVkZC1iYzY5LTA5ZTAwYjk3OGY1OBkBOKEFoQJ4My8yYmlsdGgwZW9nL291dC92MS8zNmFkZGYzN2EzZGM0OTFmYmFmMTU1ZGNiMjAxODNkZFggVQBYeB3M-S3bl2m9v2WNwPZevY8UwFlmkdR1v4jK2xU/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/2bilth0eog/out/v1/36addf37a3dc491fbaf155dcb20183dd/e05c6f55-4621-4bca-9e5d-7fad9bfbc5b0-cenc.mpd
+#EXTINF:-1 tvg-id="B0HRSJKC17" tvg-name="Dec 11 - UTR PTT Newport Beach" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.860e31c8-275e-4338-8ef7-656a5f8bb210/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 11 - UTR PTT Newport Beach
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8752cc728c02e8daa4e342cc36147242:4adeb63eff812a1020b96e606132de50
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprMA9IBhprHEjIA2ZmYXN0bHkCeChmaWQ6MDFhMjY2N2MtNGU5Yy03NTJhLTljOTItNjZjYTllZGVmYTc2GQE4oQWhAngzL3Izc2QxcDA3eWgvb3V0L3YxL2QyYjhhYzgzNDU2YTRlZmU4NDJiOTVkMjAwZjI0MDU1WCDCyg2cxQDAITmDYLwQpXvmlQsO-R7f6_50UZGw52FobA/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/r3sd1p07yh/out/v1/d2b8ac83456a4efe842b95d200f24055/08d9eaee-c5ce-4630-8927-ba1d8b8ba6ca-cenc.mpd
+#EXTINF:-1 tvg-id="B0HP45R2S7" tvg-name="Everton vs. Arsenal" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a41e88d3-093b-49f1-bc9f-59fb980b2c45/3/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="Prime Video Free Sports",Everton vs. Arsenal
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
+#EXTINF:-1 tvg-id="B0HV74667S" tvg-name="MLF - Team Series Summit Cup Championship Round" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.caf35b37-9543-422e-bbd2-17488c288041/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",MLF - Team Series Summit Cup Championship Round
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=99b9ee4e673c2a5372fc76db8e59f989:98f0d4ac93a419b81489da17aec8a58f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://a90live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprMA9JBhprHEjJA2Zha2FtYWkCeChmaWQ6MDFhMjY2N2MtNTRjNy03MjAzLTg5OGYtOTczNWJhNjRhZmQ4GQE4oQWhAngzL216c3prZ3RqeWcvb3V0L3YxLzZiNzJlYzk2ZjljZTRlODlhNjc1ZTJkM2I2NjY3OThiWCCrn8baqivTFLsAGUA_soMRLOabHPBB7GaSv56TPN0iLA/IAD/35af5ab120c04930aedbebf579f0b276/v1/dash/159325541587/imdb_amagi_amzn1_dv_live_csid_208d9052-c852-4a59-954a-a06f4279f6fe_us-east-1_iad_dash_h264/startover/clients/dash/manipulated-manifest-iad-prod/enc/mzszkgtjyg/out/v1/6b72ec96f9ce4e89a675e2d3b666798b/097c15ed-5dc7-4c25-93f1-3e421c81bfcd-cenc.mpd?aws.sessionId=9a60a2d5-e131-42a1-b5fd-0cd049192840
 #EXTINF:-1 tvg-id="B0HTN9F8LW" tvg-name="World IBJJF Jiu-Jitsu No-Gi Championship" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.9c1823ed-3357-41ad-b1da-df4db68c806c/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",World IBJJF Jiu-Jitsu No-Gi Championship
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
