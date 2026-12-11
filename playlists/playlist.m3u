@@ -7,6 +7,13 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ufqkf1fksj/out/v1/25aa8d25edeb42b7bb6f7cdf12e656e3/cenc.mpd
+#EXTINF:-1 tvg-id="B0HQDMN6TN" tvg-name="International League T20 2026 - 26th Match - Sharjah Warriorz vs Mi Emirates" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.fee8d4cc-0bea-4d6c-bf26-d1913a273bd5/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow Cricket Event Info",International League T20 2026 - 26th Match - Sharjah Warriorz vs Mi Emirates
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=82a46f6536f59365e3447250bd61380a:395428dbd3e95aef365720eab2f0ed50
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xggmfctqgb/out/v1/4d1fafeb73e24a0d9100ad138e334849/cenc.mpd
 #EXTINF:-1 tvg-id="B0HRTJ99QH" tvg-name="Day 4" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.80776c64-84eb-41a8-85e9-b4748ee85612/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",Day 4
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -21,13 +28,6 @@ https://ABDIBYLAAAAAAAAMPSN56Z25SZA2L.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://a94live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprL7rmBhprG_RmA2Zha2FtYWkCeChmaWQ6MDFhMjY1MzItYjIyZC03NjgxLTgyZGMtMDdkNTA2M2U2NmMxGQE4oQWhAnghL3BsYXliYWNrL20vd3NyMjdoYnByai93c3IyN2hicHJqWCApgnGqauMx8SeGhwoo_GzmRuxgs7PKuqSxgdg_Z5764g/CMH/71a42bef58614283a0dbe059bc540325/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_ee1eefc7-b761-4beb-84b7-fc48f5e69ed3_us-east-1_cmh_dash_h264/playback/m/wsr27hbprj/wsr27hbprj/cenc.mpd?aws.sessionId=b889827a-f40f-4778-ab83-5913644b73a5
-#EXTINF:-1 tvg-id="B0HS42NCBM" tvg-name="LIVE: AfrAsia Bank Mauritius Open Day 2" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.570deea6-6511-43af-a553-5b804369cc14/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",LIVE: AfrAsia Bank Mauritius Open Day 2
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=50167d69dfeaea1b55a22b335989fbb6:e761d3acb4ea6174eeb25065bfa6f4fc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
-https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprL3unBhprG7UnA2ZmYXN0bHkCeChmaWQ6MDFhMjY0M2ItYTA2OC03MzJhLWFkZWMtY2M0Yjg1OGZkMzA2GQE4oQWhAnghL3BsYXliYWNrL20vMG1tYjJuenhwdy8wbW1iMm56eHB3WCCZpBENSRjefYcXn8qqSgaKtfIeICOxUg-igBBrRdXVxg/PDX/41ea2fa175b342e0a90225b57cf04c28/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_4bee482e-d468-425d-9277-4c589ba6861c_us-west-2_pdx_dash_h264/playback/m/0mmb2nzxpw/0mmb2nzxpw/cenc.mpd?aws.sessionId=c0b4fa4e-fce9-4f21-bea7-23d5c0885b33
 #EXTINF:-1 tvg-id="B0H6GN8KKQ" tvg-name="ONE Friday Fights 182" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.1f83e6b8-d330-46cb-90f8-20209cd5e939/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",ONE Friday Fights 182
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
