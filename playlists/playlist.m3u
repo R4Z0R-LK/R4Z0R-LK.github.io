@@ -7,6 +7,13 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ufqkf1fksj/out/v1/25aa8d25edeb42b7bb6f7cdf12e656e3/cenc.mpd
+#EXTINF:-1 tvg-id="cfy-15136" tvg-name="ILT International League T20" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10" group-title="CFY Live Cricket",ILT International League T20
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3b48b809cca39bcee47e2c40077fd9cc:4b141ceae8b7873fef0d335938c95160
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/conxsk5nxs/out/v1/e749ce2083f84bf09a3ff2c7a9234ba2/cenc.mpd
 #EXTINF:-1 tvg-id="B0HQDMN6TN" tvg-name="International League T20 2026 - 26th Match - Sharjah Warriorz vs Mi Emirates" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.fee8d4cc-0bea-4d6c-bf26-d1913a273bd5/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow Cricket Event Info",International League T20 2026 - 26th Match - Sharjah Warriorz vs Mi Emirates
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -21,13 +28,6 @@ https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xggmfctqgb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://ABDIBYLAAAAAAAAMPSN56Z25SZA2L.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprL57IBhprG9hIA2pjbG91ZGZyb250AngoZmlkOjAxYTI2NGM0LWRiYjctNzNlNS1iMzE5LTY2NTg1NzAwOGNmNBkBOKEFoQJ4IS9wbGF5YmFjay9tL201emFkdGpiM2UvbTV6YWR0amIzZVggG9v9_md051fssv4q0yTiIq2QNkhWmc6kWJ_fHRe0bcY/CMH/2386fc3229234e56b77d17303694bdd0/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_a0ebfaae-d881-4d8e-9ba1-4e699ba79f4f_us-east-1_cmh_dash_h264/playback/m/m5zadtjb3e/m5zadtjb3e/cenc.mpd?aws.sessionId=fe705521-041d-4265-8789-066ff1134f6d
-#EXTINF:-1 tvg-id="B0HTCSRLL1" tvg-name="LIVE Weigh In-Liddard vs. Soro" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.16d11ede-4202-4845-85bf-a687ef886338/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",LIVE Weigh In-Liddard vs. Soro
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=348c8e5a84179799abed76a8a34dca9d:40270023f492c3f66cf12d8b3db9bc63
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
-https://a94live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprL7rmBhprG_RmA2Zha2FtYWkCeChmaWQ6MDFhMjY1MzItYjIyZC03NjgxLTgyZGMtMDdkNTA2M2U2NmMxGQE4oQWhAnghL3BsYXliYWNrL20vd3NyMjdoYnByai93c3IyN2hicHJqWCApgnGqauMx8SeGhwoo_GzmRuxgs7PKuqSxgdg_Z5764g/CMH/71a42bef58614283a0dbe059bc540325/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_ee1eefc7-b761-4beb-84b7-fc48f5e69ed3_us-east-1_cmh_dash_h264/playback/m/wsr27hbprj/wsr27hbprj/cenc.mpd?aws.sessionId=b889827a-f40f-4778-ab83-5913644b73a5
 #EXTINF:-1 tvg-id="B0H6GN8KKQ" tvg-name="ONE Friday Fights 182" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.1f83e6b8-d330-46cb-90f8-20209cd5e939/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",ONE Friday Fights 182
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
