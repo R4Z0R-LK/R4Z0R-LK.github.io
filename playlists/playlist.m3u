@@ -1,5 +1,12 @@
 #EXTM3U x-tvg-url=""
 
+#EXTINF:-1 tvg-id="B0HQCWCGQW" tvg-name="ACC Women's U19 Asia Cup 2026 - 5th Match - Indonesia Women U19 vs Thailand Women U19" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.86b529f5-c435-44ec-a9cf-cd054b8b66d5/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow Cricket Event Info",ACC Women's U19 Asia Cup 2026 - 5th Match - Indonesia Women U19 vs Thailand Women U19
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=91dc514239d76de65f22329317fe8107:c162eb55b9beded4b20f2e4a106dc3c6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd
 #EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/10/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow Cricket Event Info",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -14,13 +21,6 @@ https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vnzyzyjwng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprMaAPBhprHdmPA2ZmYXN0bHkCeChmaWQ6MDFhMjZjOTktZGEwYS03MGU5LThjZjQtZTZjM2Y2YzQwZTA5GQE4oQWhAngzL21vb3gya3JuOXMvb3V0L3YxL2U4NWE4MjYyNjIwYzQ4YTBiN2M0YjE4NWE1M2MyOGU1WCBqH1HTJUkh39nIVAcrsUIqWu2L5rrHRuNtQnqhLiQOow/CMH/c637e40a93cd4368ae24c85f12da7687/v1/dash/159325541587/imdb_ottera_amzn1_dv_live_csid_610ccc26-479b-4d79-8c18-5ac0e6ceff38_us-east-1_cmh_dash_h264_none_stereo/startover/clients/dash/manipulated-manifest-iad-prod/enc/moox2krn9s/out/v1/e85a8262620c48a0b7c4b185a53c28e5/45a8c33c-8ab3-4303-b8f0-cc0890954a05-cenc.mpd?aws.sessionId=3cb3b89e-d4b4-4229-8705-4946756f8ea5
-#EXTINF:-1 tvg-id="B0HQ5H26X3" tvg-name="Dec 12 - UTR PTT Newport Beach" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3ba044b6-cc6e-472c-8996-87960eb8b4f8/5/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 12 - UTR PTT Newport Beach
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=49744f988897533e63ac8d0c482e6f3c:dc46d4a131d1435ea308b6ab24fa2028
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
-https://ABGRUUMAAAAAAAAMHE2AYBKYUBBBR.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprMZIABhprHcuAA2pjbG91ZGZyb250AngoZmlkOjAxYTI2YzYyLWVlZWMtNzRkNi04MjQ1LTc1NTg0ZjMyZmRiNxkBOKEFoQJ4My9lNWgyaTZidWtlL291dC92MS8zZGNlNzE0YThmMzg0YTk1OGQwMjlkMGZjMGI2NWRkYlgga58l3YarysSK7pAe-PpIsR2w6cOo3cDiYY1pFwq1jmU/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/e5h2i6buke/out/v1/3dce714a8f384a958d029d0fc0b65ddb/7ccb8c0a-b693-418d-a1b6-476816dcefe9-cenc.mpd
 #EXTINF:-1 tvg-id="B0HT5SG9FK" tvg-name="ECHL Hockey: Adirondack Thunder vs New Mexico Goatheads" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.90d2fe72-420c-4914-87c5-5045290a08c1/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",ECHL Hockey: Adirondack Thunder vs New Mexico Goatheads
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -28,6 +28,20 @@ https://ABGRUUMAAAAAAAAMHE2AYBKYUBBBR.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://ABDJ6XTAAAAAAAAME2CM3FHGYXB7X.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprMcM7BhprHfy7A2pjbG91ZGZyb250AngoZmlkOjAxYTI2ZDIzLTNiYTUtNzMyZi04ODU5LWM3ZDNlNGFiNjVlNRkBOKEFoQJ4IS9wbGF5YmFjay9tL3d4cWJpYnRmaGsvd3hxYmlidGZoa1ggXSdJ5tM8w6mcnWDLD2fpWWg5e5bMKHS4tD1sbBQzc8E/PDX/5f176f7786784762b96e7aea921c3516/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_fc5da3a5-598e-42d0-852c-a28df991fe22_us-west-2_pdx_dash_h264/playback/m/wxqbibtfhk/wxqbibtfhk/cenc.mpd?aws.sessionId=b32463ad-767c-429b-865e-5ea433aa9784
+#EXTINF:-1 tvg-id="B0HVC11STL" tvg-name="MLS El Resumen⁩" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5ec4dfed-06bd-468b-be6b-0dc6a332d662/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/appletvus/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1607,885,234,117_kv6e4ed7a60d36179896a92487d4bec652_SX624_FMpng_.png" group-title="Prime Video Free Sports",MLS El Resumen⁩
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6d9347fec225a195d1fb42ecc56e5ac5:78fc199373df2a35dd386c84d9fe2f18
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprMeZiBhprHh_iA2ZmYXN0bHkCeChmaWQ6MDFhMjZkYWMtOGJmNS03NWVjLWIyZTMtODRjNjQ1OTliMjcyGQE4oQWhAngzL2pmeHJkbGViaDYvb3V0L3YxLzVlNzBkZTc3ZmY3ZDRmYThiNjAzNTBkNDAzZjE0MTRmWCBGbhoCOEavHWx514snvaMdjuvPipY7UJ6hOUvSIlhb6Q/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/jfxrdlebh6/out/v1/5e70de77ff7d4fa8b60350d403f1414f/61345d34-ad23-48d7-a734-f9b595385fc9-cenc.mpd
+#EXTINF:-1 tvg-id="B0HV3X42GY" tvg-name="MLS Wrap-Up⁩" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.deba9886-6705-4905-9d2d-091628b6f47b/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/appletvus/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1607,885,234,117_kv6e4ed7a60d36179896a92487d4bec652_SX624_FMpng_.png" group-title="Prime Video Free Sports",MLS Wrap-Up⁩
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6f2352185869dd2e1f8e54e03a2d57dd:77a7a261e6e5f765969c1a6d2b5a8d6c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprMeZkBhprHh_kA2ZmYXN0bHkCeChmaWQ6MDFhMjZkYWMtOTRjYi03N2FhLThiODMtMmE0MGRmMTY0YjU2GQE4oQWhAngzL3J4OXpmNnZqNmUvb3V0L3YxLzgxZTkxYjk1MWQxMDRlMGM5ZmM1NjhmYzYxZWEwNDMzWCAZ5SabYAkbODf1x1huzF-CAcVY2igPShSDDPZdEr3-MA/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/rx9zf6vj6e/out/v1/81e91b951d104e0c9fc568fc61ea0433/1ec7352e-e198-443b-b628-a9f4b49b97ef-cenc.mpd
 #EXTINF:-1 tvg-id="B0HSK87821" tvg-name="Moonah Links, Final Round" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.9abf4477-e58d-4c41-b9f1-d46c788d5d13/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",Moonah Links, Final Round
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
