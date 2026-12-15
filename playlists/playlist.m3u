@@ -7,6 +7,20 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprNR0EBhprIVaEA2ZmYXN0bHkCeChmaWQ6MDFhMjdhMzktZjNlZC03MDgxLTlmY2QtMTAzMTNmNWY2YTMwGQE4oQWhAngzLzhvNHFmbHRlY2Qvb3V0L3YxLzg3NDVjN2MwODEzMDRiY2I4MDdjZjg5NTZmMDkzYmNiWCAIIzp8V9OuUJ440ktBzH7X9slMAnBsu0Vm6wgvOFmNOA/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/8o4qfltecd/out/v1/8745c7c081304bcb807cf8956f093bcb/ef322977-417e-495d-9a8c-16a4213b0796-cenc.mpd
+#EXTINF:-1 tvg-id="B0HVD2ZVQL" tvg-name="Dec 15 - PTT Nashville" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9c31f3de-9f86-4404-8807-fe9943eb2d22/5/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 15 - PTT Nashville
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=bdc4ffdb3878e9104dd322a5cf0e4e81:89101174880c0c76f30443a7787a03ca
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://a68live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprNTkqBhprIXKqA2Zha2FtYWkCeChmaWQ6MDFhMjdhYTctZWE1NC03MmVmLTkyNTktNjcxNGVlNGFkNzFkGQE4oQWhAngzL3N2YXJ0dGhxa2Yvb3V0L3YxLzE4Mjk1ZDM5Yzg2YjRjZDU4YTRkMmNmMWUyNTY4YWQzWCAjYL6-gxtLo5U-UefZ5_-XnV0yyIyqZTmUk7o-67ndWQ/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/svartthqkf/out/v1/18295d39c86b4cd58a4d2cf1e2568ad3/59cf676a-8457-4d8a-910a-4cf2d26cc66c-cenc.mpd
+#EXTINF:-1 tvg-id="B0HRWVZDB8" tvg-name="Maccabi Rapyd Tel Aviv vs. Žalgiris Kaunas" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.fa87aa27-4b67-45d5-aca6-2defdab26950/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",Maccabi Rapyd Tel Aviv vs. Žalgiris Kaunas
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd
 #EXTINF:-1 tvg-id="B0HTP768FX" tvg-name="Pro Billiard Series: All Stars" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f5a00e3e-77db-4fe4-ba9c-55e3605de1de/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",Pro Billiard Series: All Stars
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
