@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 
-#EXTINF:-1 tvg-id="B0HTGWSRDV" tvg-name="Dec 15 - PTT Boca Raton Men" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6942ceb5-e581-4e92-b12b-3f5e8f227fff/7/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 15 - PTT Boca Raton Men
+#EXTINF:-1 tvg-id="B0HTGWSRDV" tvg-name="Dec 15 - PTT Boca Raton Men" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6942ceb5-e581-4e92-b12b-3f5e8f227fff/8/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 15 - PTT Boca Raton Men
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=18f65e56ae513a11a4f8d2ebe2964891:4d627f5383c0530ca47dc04ce935c52e
@@ -21,7 +21,7 @@ https://ABKZBCIAAAAAAAAMMSWB2HUKLNQ6J.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprNVVFBhprIY7FA2ZmYXN0bHkCeChmaWQ6MDFhMjdiMTUtYjQ0ZC03NzU4LWEzYzEtYjg2Nzg0Nzk4NjZhGQE4oQWhAngzL2o5bmF5YmtkdXQvb3V0L3YxL2FiYWQxYzc4YjE4YjQxODhiZWIxNTI2YzQ2N2VmZDgwWCDpxjn5WVGU35ukkXQDG3Lw060e3ZSwQQ_-GXeaSxrsDw/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/j9naybkdut/out/v1/abad1c78b18b4188beb1526c467efd80/f33959fe-01da-41da-b81c-1db2c4d000fd-cenc.mpd
-#EXTINF:-1 tvg-id="B0HVN9W9FL" tvg-name="Doncaster Rovers FC vs. Oxford United FC" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f1f2dc28-3f36-4cc9-82cc-677d10aed3a1/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",Doncaster Rovers FC vs. Oxford United FC
+#EXTINF:-1 tvg-id="B0HVN9W9FL" tvg-name="Doncaster Rovers FC vs. Oxford United FC" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f1f2dc28-3f36-4cc9-82cc-677d10aed3a1/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",Doncaster Rovers FC vs. Oxford United FC
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
