@@ -7,7 +7,7 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprNm6JBhprIqgJA2ZmYXN0bHkCeChmaWQ6MDFhMjdmNjAtNjUwNi03NzE3LTg4YmYtMGM4OGJkNWZjMjkzGQE4oQWhAngzLzBzbDd4eG9nMzMvb3V0L3YxLzlkYTk2ZTgwZjBlNDQ4NmRhMmY5NzQyZGRiNjk0Y2UxWCASVjIMlgrfAUFxnCc67OYSrdRwk9Cx8G-oAewotQpvCg/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/0sl7xxog33/out/v1/9da96e80f0e4486da2f9742ddb694ce1/ca118ddd-2afc-4ae3-aacf-98a09a483268-cenc.mpd
-#EXTINF:-1 tvg-id="B0HTSZ7NWT" tvg-name="Dec 16 - PTT Nashville" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1dc9f4ef-16e0-4c46-b3b4-24eeea44a986/4/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 16 - PTT Nashville
+#EXTINF:-1 tvg-id="B0HTSZ7NWT" tvg-name="Dec 16 - PTT Nashville" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1dc9f4ef-16e0-4c46-b3b4-24eeea44a986/5/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 16 - PTT Nashville
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ae84abe012b30db4929544498a18f544:bdb9d48417d28a7a7f7e69223f0c12e7
