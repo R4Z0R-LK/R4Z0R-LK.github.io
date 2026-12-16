@@ -1,5 +1,12 @@
 #EXTM3U x-tvg-url=""
 
+#EXTINF:-1 tvg-id="B0HT38VYLD" tvg-name="ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d13c2eb-7092-4007-8e82-272f1f446886/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow Cricket Event Info",ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8abd70d32b5b0f54b080b1afcea3922a:1f67523632c510e8f891c6c60cf242e2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/17n63jrqxo/out/v1/cef62c14669a4150b6af27236401029f/cenc.mpd
 #EXTINF:-1 tvg-id="B0HBMRVK57" tvg-name="Dec 15 - PTT Newport Beach" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a5e8be40-da3d-40cd-9c43-7457c0466950/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 15 - PTT Newport Beach
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -7,20 +14,6 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprNYaGBhprIcAGA2ZmYXN0bHkCeChmaWQ6MDFhMjdiZDYtMTc1OC03MzY4LWJlYjktYWNiN2Y2Nzk4NTQ5GQE4oQWhAngzL2tldmp1b2lvcTQvb3V0L3YxLzM0ZGIxNGQ2OWIyYjQ4Y2FhZTViYmZlNDg4MDY4OTVhWCC559Pzk6Sn5FNbgkiR9MGrqWdwZ_kVySrYjAA9R88m_A/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/kevjuoioq4/out/v1/34db14d69b2b48caae5bbfe48806895a/52eb1c11-ffb5-410c-a351-111add4406ce-cenc.mpd
-#EXTINF:-1 tvg-id="B0HTP768FX" tvg-name="Pro Billiard Series: All Stars" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f5a00e3e-77db-4fe4-ba9c-55e3605de1de/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",Pro Billiard Series: All Stars
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4f2ff5ddcc887c84c35487e0935c8f5f:5facdc672eb528921529496ac0b78980
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
-https://a124live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprNYaEBhprIcAEA2Zha2FtYWkCeChmaWQ6MDFhMjdiZDYtMTI5Ny03NGU5LThkYTgtZTNiZThkMDM4MGRhGQE4oQWhAnghL3BsYXliYWNrL20veWh3eHd5d3NpZC95aHd4d3l3c2lkWCBTTDgzbXVCB58SR0Bghzw5qhGcuTV1j0pjdBtX5HSkBA/IAD/c95cf5b3f4a44d3da66f4356ebd26838/v1/dash/791992545818/imdb_ottera_amzn1_dv_live_csid_5eedb251-2714-45a7-baf4-ff836e7170e2_us-east-1_iad_dash_h264_none_stereo/playback/m/yhwxwywsid/yhwxwywsid/cenc.mpd?aws.sessionId=7f369dd5-fe35-4583-831f-3c5043018be5
-#EXTINF:-1 tvg-id="B0HTDNRQFN" tvg-name="USHL Hockey: Cedar Rapids RoughRiders vs Des Moines Buccaneers" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.ce1d335b-b17c-40ea-9aef-f81fe839a378/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",USHL Hockey: Cedar Rapids RoughRiders vs Des Moines Buccaneers
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=73cc4a75455e515e04517b6e66ec955b:7d62d7343cbc9ea399efb5bd37b1c063
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
-https://a14live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprNamkBhprIeMkA2Zha2FtYWkCeChmaWQ6MDFhMjdjNWYtNDZhYy03NDBlLWEyZTYtMGJkNjdhNzcyZDQ3GQE4oQWhAnghL3BsYXliYWNrL20vdmdjMWhpOXpvMC92Z2MxaGk5em8wWCAGBT7e7VoKvVnEtQnb-aLh70lAXUctOslXH_stTVJlEg/IAD/3f971a96aefd45b99e818dc57078ce4b/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_fc5da3a5-598e-42d0-852c-a28df991fe22_us-east-1_iad_dash_h264/playback/m/vgc1hi9zo0/vgc1hi9zo0/cenc.mpd?aws.sessionId=591dc441-776c-4f46-86ee-048db27f68e6
 #EXTINF:-1 tvg-id="B0HLYWMVMJ" tvg-name="WPT Bay 101 Shooting Star Championship Final Table" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.336e2e9c-842b-499d-9ed4-379e9b7480c6/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",WPT Bay 101 Shooting Star Championship Final Table
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
