@@ -1,12 +1,5 @@
 #EXTM3U x-tvg-url=""
 
-#EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/6/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow Cricket Event Info",England tour of South Africa 2026-27 - 1st Test - South Africa vs England
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=395a6f6fb9f960cb2c0f0babbd375dbb:76cdecdf29a942163bdc5b7e1c403966
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
-https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/k0cafa7po6/out/v1/732fe86e60214e54b891ca5324456980/cenc.mpd
 #EXTINF:-1 tvg-id="cfy-15136" tvg-name="ILT International League T20" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10" group-title="CFY Live Cricket",ILT International League T20
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -21,6 +14,27 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tzg6tde2bs/out/v1/6a7fb85195b24991bf7aea117924a6d3/cenc.mpd
+#EXTINF:-1 tvg-id="B0HVBZ9DQ3" tvg-name="Dec 18 - PTT Boca Raton Men" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.269da58b-1404-4c2e-9368-9253cdb3629f/16/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 18 - PTT Boca Raton Men
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be2c56af3a6bc64ce885ba2be81b2c0d:15ed1fc2ae12b3329e72f0562c272bc5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprOS3ABhprJWdAA2ZmYXN0bHkCeChmaWQ6MDFhMjhhMWItNTUwNy03NmQyLWIzNTgtM2RkMjQ3ZjU1MzZmGQE4oQWhAngzL2x2MGx4OGZ3MmMvb3V0L3YxLzNkODA3MWQ5MzA2NzQ2NWM4OGM3ZDI2MDg3ZTAzOGY4WCBbnLnSXQ4gUjIY6eOiMBd4w5l0kDvWKyRTuulSFrr7eg/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/lv0lx8fw2c/out/v1/3d8071d93067465c88c7d26087e038f8/aaa70ecb-0faf-4903-805f-1d1b2acee7e1-cenc.mpd
+#EXTINF:-1 tvg-id="B0HTKLF7CQ" tvg-name="Dec 18 - PTT Nashville" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b4c56f70-57a3-415e-a9d2-61b0b3fc2c93/4/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 18 - PTT Nashville
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d0270dc7d6c72bf162205b4fe9295096:b8b7fbc37f6c59c5fa3dc3bf05d32df9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprOS3BBhprJWdBA2ZmYXN0bHkCeChmaWQ6MDFhMjhhMWItNTdmOC03NzQ4LWIzM2ItZWZkMjdlOTI5NDFlGQE4oQWhAngzL3ZqZmFhY3Jtdmwvb3V0L3YxLzc4ZmVjMzQ4NTg5MDQyMjM5N2FhNmExMTlkMDM4OGE0WCByg5OZ1iH0KCs1Qu3X5R5tKvZ17tSwy86k3PvudDGEsg/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/vjfaacrmvl/out/v1/78fec3485890422397aa6a119d0388a4/14e4f392-7d99-4480-8b53-2c6b9dc0b564-cenc.mpd
+#EXTINF:-1 tvg-id="B0HTBKW5G8" tvg-name="LIVE Weigh In-Cacace vs. Ball" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8853cb23-660b-45b4-889e-96fdbe930356/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",LIVE Weigh In-Cacace vs. Ball
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=348c8e5a84179799abed76a8a34dca9d:40270023f492c3f66cf12d8b3db9bc63
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://a94live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprOS2-BhprJWc-A2Zha2FtYWkCeChmaWQ6MDFhMjhhMWItNGQ2Yy03N2YzLWFlYTktNTllZjM5MzQyZTEwGQE4oQWhAnghL3BsYXliYWNrL20vd3NyMjdoYnByai93c3IyN2hicHJqWCAByV2LPhEcRUSGep082cLChQxgYLMsrN43BEGDEOr_hQ/CMH/71a42bef58614283a0dbe059bc540325/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_ee1eefc7-b761-4beb-84b7-fc48f5e69ed3_us-east-1_cmh_dash_h264/playback/m/wsr27hbprj/wsr27hbprj/cenc.mpd?aws.sessionId=b2e49fd7-0d09-438a-a606-fecb01062422
 #EXTINF:-1 tvg-id="B0HS4B76RM" tvg-name="ONE Friday Fights 183" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.2691e1e2-d639-48eb-9bcf-b0830aea96a0/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",ONE Friday Fights 183
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
