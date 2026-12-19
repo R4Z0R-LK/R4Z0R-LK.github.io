@@ -7,13 +7,6 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vxax3rngwx/out/v1/279d16e81a0c4c6189e16643de4daf1c/cenc.mpd
-#EXTINF:-1 tvg-id="B0HVBZ9DQ3" tvg-name="Dec 18 - PTT Boca Raton Men" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.269da58b-1404-4c2e-9368-9253cdb3629f/16/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 18 - PTT Boca Raton Men
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=be2c56af3a6bc64ce885ba2be81b2c0d:15ed1fc2ae12b3329e72f0562c272bc5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
-https://ABAGKOSAAAAAAAAMH3UN7KPD4XJN5.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprOcFoBhprJfroA2pjbG91ZGZyb250AngoZmlkOjAxYTI4YzVjLTFjNGEtNzVkYS1hMzIyLWQzNjE3MzU0MGRhOBkBOKEFoQJ4My9saGhqZWhrbmdyL291dC92MS9lNjllM2FlZmIwMjQ0NzNiOTE3YWVjZjlmNzQ0OWUyZFgg0jr6xvygWds-2w2TFaNTY6XX7xwfn1uKLhG0GEF2TL4/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/lhhjehkngr/out/v1/e69e3aefb024473b917aecf9f7449e2d/2dd0650a-6913-4eb8-8fa0-6233efac7d5e-cenc.mpd
 #EXTINF:-1 tvg-id="B0HPKSD5G9" tvg-name="Dec 18 - PTT Newport Beach" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6c3b1ce8-3ad3-42a4-9b8f-28cb8b8f35d9/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 18 - PTT Newport Beach
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
