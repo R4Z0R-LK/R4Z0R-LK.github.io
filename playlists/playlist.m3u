@@ -35,13 +35,6 @@ https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51fa04gmll
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-#EXTINF:-1 tvg-id="B0HVCWHCPF" tvg-name="Dec 19 - PTT Newport Beach" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e495f5f8-4cb2-4fa9-9231-7009c50bb694/4/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 19 - PTT Newport Beach
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f2513d190222c9f0edbd8828dace4500:54a6839069dcaaf4a24e384ebf90016f
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
-https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprOsyDBhprJwYDA2ZmYXN0bHkCeChmaWQ6MDFhMjkwNmYtN2VmMi03MDk0LWE5ZjYtOGU3NDlmOGE1OWYwGQE4oQWhAngzL2NldjZ5c2c2cXkvb3V0L3YxLzMzYjI3MzE0ZDlkMzQ2NWE4MDlkODMyNTc4MTEzMDU4WCDAptQrM-9fJ6ZVGGz9prZFz9sVr7_tzxqY8uJftZE9TA/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/cev6ysg6qy/out/v1/33b27314d9d3465a809d832578113058/b0e38b65-05c7-4724-b461-04e3b03e6632-cenc.mpd
 #EXTINF:-1 tvg-id="B0HVJZ585L" tvg-name="Dec 20 - PTT Loughborough" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.69c6c912-8381-479b-abe7-252807c9298e/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 20 - PTT Loughborough
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
