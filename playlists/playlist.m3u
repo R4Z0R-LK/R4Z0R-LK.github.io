@@ -14,13 +14,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/aobrv1pefk/out/v1/cdd72704b2d24176a1a6067502444880/cenc.mpd
-#EXTINF:-1 tvg-id="B0HV58W979" tvg-name="American Formula Sim Series-Round 3: New Hampshire Motor Speedway" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.24521406-13c0-4c59-9d01-50b04a39b142/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",American Formula Sim Series-Round 3: New Hampshire Motor Speedway
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3f6204519e5af529b9e39da453d7cd49:e17858d06460d3b21d6bfedbd6f59037
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
-https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprPDMcBhprKGycA2ZmYXN0bHkCeChmaWQ6MDFhMjk1ZTgtNDMxYS03MjBjLWEyOTAtOThhNTdkZDExZTBjGQE4oQWhAnghL3BsYXliYWNrL20vNHRqZ2hoMnFxcy80dGpnaGgycXFzWCCYL8Jv-GtogphtP4tt89P0d3Ols-DXQ9-9ui8nA7W8Pg/IAD/4d9d9c10044f458ba2edd55ceffd9a70/v1/dash/791992545818/imdb_frequency_amzn1_dv_live_csid_10255d02-ddc6-439f-8a3e-2149a34ed79a_us-east-1_iad_dash_h264_none_stereo/playback/m/4tjghh2qqs/4tjghh2qqs/cenc.mpd?aws.sessionId=c0c5d945-b457-4b7f-b275-90f9091b9847
 #EXTINF:-1 tvg-id="B0HPBXKDF8" tvg-name="Dec 21 - PTT Hyogo" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.83b384bd-4517-4da4-a64c-fdbc9bf67fb5/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 21 - PTT Hyogo
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
