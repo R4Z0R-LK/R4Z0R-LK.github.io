@@ -7,10 +7,3 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/aobrv1pefk/out/v1/cdd72704b2d24176a1a6067502444880/cenc.mpd
-#EXTINF:-1 tvg-id="B0HPBXKDF8" tvg-name="Dec 21 - PTT Hyogo" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.83b384bd-4517-4da4-a64c-fdbc9bf67fb5/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 21 - PTT Hyogo
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2be94cb96587809a170058db64ee6705:d4fae8c487fe0970c11195c243c8dcd4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
-https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprPEEpBhprKHqpA2ZmYXN0bHkCeChmaWQ6MDFhMjk2MWYtMjZhZS03N2VhLWFkNjEtYjg0YWJmNWFkM2QxGQE4oQWhAngzL2N5dGh1enp4ODAvb3V0L3YxL2ViYzlmY2I1M2VkZDRmMTM5ZGEyNzNlNjU0ZTZmYjljWCACGgS9_LXVHHgVfyyH8mMq-mngo2WL0kS5IqFJLIdLgA/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/cythuzzx80/out/v1/ebc9fcb53edd4f139da273e654e6fb9c/54dbcd2a-8e71-4fac-bdc4-749f6e768dc0-cenc.mpd
