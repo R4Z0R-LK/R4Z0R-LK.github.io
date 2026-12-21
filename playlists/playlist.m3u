@@ -1,5 +1,12 @@
 #EXTM3U x-tvg-url=""
 
+#EXTINF:-1 tvg-id="B0HWZVFYLR" tvg-name="Dec 21 - PTT Boca Raton Men" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3643a070-fb1e-46e6-9caa-f35b1d8032cf/8/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 21 - PTT Boca Raton Men
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6b6d9e1ab6dcc387edd127f76e016886:a784c6d81c78f36b707c8fe775ed717d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://a181live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprPQ0RBhprKUaRA2Zha2FtYWkCeChmaWQ6MDFhMjk5M2ItYWExOC03MjI3LWFkODgtOTQzNTExYWZiODhkGQE4oQWhAngzL2pvdWx6Ym94ZWUvb3V0L3YxL2ZkN2VlOTNkMGE2OTRlYzhiNDc3YjEwOTk2NjEwNGZjWCB8aIpWAAt1MhKNkOL6MpU9rXKqoKgJvCfzerZp73r_ow/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/joulzboxee/out/v1/fd7ee93d0a694ec8b477b109966104fc/d4a7e18c-b989-43bd-89ec-c9f6b371fa30-cenc.mpd
 #EXTINF:-1 tvg-id="B0HVFMKT6H" tvg-name="Dec 21 - PTT Loughborough" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.972ef4f4-fef0-4366-b1d8-f6fa8d94800d/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 21 - PTT Loughborough
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
