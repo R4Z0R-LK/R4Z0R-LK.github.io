@@ -7,3 +7,10 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
+#EXTINF:-1 tvg-id="B0HWFD2WRQ" tvg-name="Dec 22 - PTT Loughborough" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d6325a76-6110-4c46-ae12-e8627fafcde8/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="Prime Video Free Sports",Dec 22 - PTT Loughborough
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cef546fdabd357d292404c497a197bbc:24a03fcb9eebe34fb7ab4c3b14a83151
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprPhE1BhprKkq1A2ZmYXN0bHkCeChmaWQ6MDFhMjlkMzMtZDUwNC03NTdkLWFlYTAtZTI1ZmEwYTI3NGQ0GQE4oQWhAngzL3V0N3h1cDV5dWQvb3V0L3YxLzMxMDFjMDdlYzI2MjRlNjA5YTE4ODA2NTNmYzkyOWVlWCArBO2kdqoCI4flc85Dyzl-EDkKLbqpQIddGMh7UmJJ0g/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/ut7xup5yud/out/v1/3101c07ec2624e609a1880653fc929ee/18cf3e53-471e-4e73-ae58-972447b08830-cenc.mpd
