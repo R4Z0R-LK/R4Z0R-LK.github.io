@@ -7,3 +7,10 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
 https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd
+#EXTINF:-1 tvg-id="B0HSWK47QW" tvg-name="Madonna di Campiglio - Men's Slalom, Run 2" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5bb7a2b2-c757-4590-9d17-2fd9ba398cac/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Free Sports",Madonna di Campiglio - Men's Slalom, Run 2
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a3e9c30f02c232f2117614e579586fc5:fc60cc724549edc2d728887f4f5bf5f3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprP-9ZBhprLCjZA2ZmYXN0bHkCeChmaWQ6MDFhMmE0N2YtOTA1OS03MzVhLThhMjgtNjNhOWEwN2NhNGYwGQE4oQWhAnghL3BsYXliYWNrL20veW93bXY2amR2NS95b3dtdjZqZHY1WCAH0dqePbZHLJkB8E5-T_wJyZI5TNvdG1u_td3VOwllSQ/IAD/a5c5c15d22b74355a4b4ac84b56e567a/v1/dash/590183725645/imdb_amagi_amzn1_dv_live_csid_17dda865-5150-4a44-99c6-76e5c801e9bd_us-east-1_iad_dash_h264/playback/m/yowmv6jdv5/yowmv6jdv5/cenc.mpd?aws.sessionId=d681ca93-5499-4fdb-a32b-919b010322b2
