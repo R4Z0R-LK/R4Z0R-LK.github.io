@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 
-#EXTINF:-1 tvg-id="cfy-15978" tvg-name="South Africa vs England" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.74ccd297-fb96-4dd4-8388-d68abf30b8e4/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="CFY Live Cricket",South Africa vs England
+#EXTINF:-1 tvg-id="cfy-15978" tvg-name="South Africa vs England" tvg-logo="https://img.sofascore.com/api/v1/team/187747/image" group-title="CFY Live Cricket",South Africa vs England
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8570f90006244c0f8f617324c1b4a70d:d9e8b280e34dc13ed574a7d64c4dc531
